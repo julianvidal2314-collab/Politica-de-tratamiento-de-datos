@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Autorización para el Tratamiento de Datos Personales</title>
+    <style>
+        body{
+            font-family: Arial, Helvetica, sans-serif;
+            background:#f4f4f4;
+            margin:0;
+            padding:40px;
+        }
+        .container{
+            max-width:900px;
+            margin:auto;
+            background:#fff;
+            padding:30px;
+            border-radius:10px;
+            box-shadow:0 2px 10px rgba(0,0,0,.15);
+        }
+        h1{
+            color:#c3002f;
+            text-align:center;
+        }
+        p{
+            text-align:justify;
+            line-height:1.7;
+        }
+        footer{
+            margin-top:30px;
+            font-size:13px;
+            color:#666;
+            border-top:1px solid #ddd;
+            padding-top:15px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+
+<h1>AUTORIZACIÓN PARA EL TRATAMIENTO DE DATOS PERSONALES</h1>
+
+<p>
+Distribuidora Nissan S.A., Talleres Autorizados S.A., Vardí Agencia de Seguros Ltda.,
+COM Automotriz S.A., Inversiones Hacienda Cerezos S.A. y Nissan Mexicana S.A. de C.V.,
+en cumplimiento de la Ley 1581 de 2012 y demás normas aplicables sobre protección de
+datos personales, informan que los datos suministrados por los titulares serán tratados
+de acuerdo con las finalidades descritas en esta autorización.
+</p>
+
+<p>
+Los datos personales serán utilizados para:
+</p>
+
+<ul>
+<li>Gestionar la relación contractual y comercial con el titular.</li>
+<li>Realizar evaluaciones de servicio e investigaciones de mercado.</li>
+<li>Enviar información comercial, promocional y publicitaria.</li>
+<li>Gestionar solicitudes, peticiones, quejas y reclamos.</li>
+<li>Prestar servicios de posventa y atención de siniestros.</li>
+<li>Prevenir el fraude.</li>
+<li>Realizar controles de seguridad.</li>
+<li>Consultar y reportar información de riesgo crediticio.</li>
+<li>Realizar fines estadísticos, gremiales y actuariales.</li>
+</ul>
+
+<p>
+Los datos sensibles, biométricos, imágenes y voz podrán ser tratados para campañas de
+marketing, encuestas, actividades comerciales, controles de seguridad y fines
+estadísticos, conforme a la autorización otorgada por el titular.
+</p>
+
+<p>
+Los datos podrán ser recolectados, almacenados, utilizados, transmitidos y transferidos
+dentro y fuera del territorio nacional cuando sea necesario para el cumplimiento de las
+finalidades autorizadas.
+</p>
+
+<p>
+El titular podrá ejercer sus derechos de conocer, actualizar, rectificar, suprimir sus
+datos o revocar la autorización, conforme a la legislación colombiana vigente.
+</p>
+
+<footer>
+<strong>Canales de atención:</strong><br><br>
+
+Dinissan:
+<a href="https://www.dinissan.com.co" target="_blank">
+https://www.dinissan.com.co
+</a><br>
+
+Vardí Agencia de Seguros:
+<a href="https://www.vardiseguros.com.co" target="_blank">
+https://www.vardiseguros.com.co
+</a>
+</footer>
+
+</div>
+
+</body>
+</html>
